@@ -1,0 +1,12 @@
+build/
+bin/
+obj/
+dist/
+.env
+*.key
+*.pem
+secrets.txt
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
